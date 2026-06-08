@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uphunt"
+version = "0.1.0"
+description = "Official UpHunt SDK — auto-apply to Upwork jobs, fetch archived job & client data, and generate AI proposals."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "UpHunt" }]
+keywords = ["uphunt", "upwork", "upwork-api", "auto-apply", "freelance", "proposals", "sdk", "api-client"]
+dependencies = ["httpx>=0.24"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://uphunt.io"
+Documentation = "https://uphunt.io/docs"
+Source = "https://github.com/ffucucuoglu/uphunt-python"
+Issues = "https://uphunt.io/docs"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uphunt"]
