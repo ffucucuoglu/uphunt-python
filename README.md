@@ -1,7 +1,7 @@
 # uphunt: Upwork API SDK for Python
 
 [![PyPI](https://img.shields.io/pypi/v/uphunt)](https://pypi.org/project/uphunt/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/ffucucuoglu/uphunt-python/blob/main/LICENSE)
 
 Official **UpHunt** SDK for Python: auto-apply to Upwork jobs, fetch archived job & client data, and generate AI proposals, all from your own stack.
 
