@@ -1,9 +1,12 @@
-# uphunt
+# uphunt: Upwork API SDK for Python
 
-Official **UpHunt** SDK for Python — auto-apply to Upwork jobs, fetch archived job & client data, and generate AI proposals, all from your own stack.
+[![PyPI](https://img.shields.io/pypi/v/uphunt)](https://pypi.org/project/uphunt/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+Official **UpHunt** SDK for Python: auto-apply to Upwork jobs, fetch archived job & client data, and generate AI proposals, all from your own stack.
 
 - 📚 Full API docs: **https://uphunt.io/docs**
-- 🔑 Get an API key: **Dashboard → Auto-Apply → API & Webhooks**
+- 🔑 Get an API key: [**UpHunt dashboard**](https://uphunt.io/dashboard), Settings, API
 
 ## Install
 
@@ -23,7 +26,7 @@ client = UpHunt(api_key="...")  # or set UPHUNT_API_KEY in the environment
 # Apply to a job
 result = client.apply(
     job_id="~022053140178050136031",
-    cover_letter="Hi — I'd love to help with this project…",
+    cover_letter="Hi, I'd love to help with this project…",
     proposal={"hourlyRate": 65, "timeline": "1 to 3 months"},
 )
 print(result["queueId"])
@@ -71,6 +74,15 @@ except UpHuntError as err:
 gen = client.generate_proposal(job_id="~01abc", reasoning_effort="medium")
 client.apply(job_id="~01abc", cover_letter=gen["proposal"])
 ```
+
+## Related
+
+- [uphunt-mcp](https://github.com/ffucucuoglu/uphunt-mcp): the same data inside Claude, Cursor and any MCP client
+- [uphunt for Node.js](https://github.com/ffucucuoglu/uphunt-node)
+- [Upwork jobs dataset](https://github.com/ffucucuoglu/upwork-jobs-dataset): free sample and market statistics
+- [uphunt.io](https://uphunt.io): AI-scored Upwork job alerts and proposals
+
+Not affiliated with, endorsed by or sponsored by Upwork.
 
 ## License
 

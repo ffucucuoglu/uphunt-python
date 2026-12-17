@@ -13,4 +13,4 @@ from .client import UpHunt
 from .errors import UpHuntError
 
 __all__ = ["UpHunt", "UpHuntError"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
